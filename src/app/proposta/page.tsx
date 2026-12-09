@@ -73,17 +73,6 @@ export default function PropostaPage() {
           <li><strong>Aparece melhor no Google:</strong> páginas rápidas e organizadas por bairro e tipo de imóvel.</li>
         </ul>
       </section>
-
-      <section className="mt-16">
-        <h2 className="text-lg font-semibold">O que precisamos da Nova Casa para começar</h2>
-        <ol className="mt-4 list-decimal space-y-2 pl-5 text-sm text-ink/80">
-          <li>Logo em alta resolução e cores da marca</li>
-          <li>Exportação dos imóveis e fotos da Widesys (ou acesso para extrair)</li>
-          <li>Lista de corretores com WhatsApp e foto, e qual número atende venda e qual atende locação</li>
-          <li>Acesso ao domínio novacasa.net.br (para apontar o site novo no lançamento)</li>
-          <li>Uma conversa de 1 hora sobre como a equipe atende os leads hoje</li>
-        </ol>
-      </section>
     </div>
   );
 }
